@@ -139,10 +139,10 @@ export default function Footer() {
               </a>
 
               <a
-                href="/ezustevek"
+                href="https://www.ezustevekmagazin.hu/"
                 className="block transition hover:text-amber-200"
               >
-                Ezüstévek
+                Ezüstévek Magazin
               </a>
             </div>
           </div>
