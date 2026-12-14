@@ -500,8 +500,8 @@ export default function PenzugyHomePage() {
             <Link href="/konyvek" className="text-[18px] font-medium tracking-[0.02em] text-[#d8c3a0] transition hover:text-[#f1e6d3]">
               Könyvek
             </Link>
-            <Link href="/ezustevek" className="text-[18px] font-medium tracking-[0.02em] text-[#d8c3a0] transition hover:text-[#f1e6d3]">
-  Ezüstévek
+            <Link href="https://www.ezustevekmagazin.hu/" className="text-[18px] font-medium tracking-[0.02em] text-[#d8c3a0] transition hover:text-[#f1e6d3]">
+  Ezüstévek Magazin
 </Link>
             <Link href="/penzugy/kapcsolat" className="text-[18px] font-medium tracking-[0.02em] text-[#d8c3a0] transition hover:text-[#f1e6d3]">
               Kapcsolat
